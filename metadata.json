@@ -1,0 +1,8 @@
+{
+  "name": "মিম",
+  "description": "মিম — বাংলা ও ইংরেজি AI ভয়েস অ্যাসিস্ট্যান্ট। হেলো মিম বললেই উত্তর, পরিবর্তনযোগ্য মিষ্টি মেয়ের কণ্ঠ, নোট, হিসাব, সার্চ ও অ্যাপ ওপেন।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

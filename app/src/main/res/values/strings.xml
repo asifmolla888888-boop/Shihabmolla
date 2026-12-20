@@ -1,0 +1,185 @@
+<resources>
+    <string name="app_name">মিম</string>
+    <string name="assistant_title">মিম</string>
+    <string name="assistant_subtitle">আপনার বাংলা ও ইংরেজি AI সহায়ক</string>
+    <string name="welcome_headline">হেলো মিম বলুন, আমি আছি</string>
+    <string name="welcome_caption">"হেলো মিম" বলুন, ছবি/ফাইল দিন বা ক্যামেরা খুলে দেখান — আমি সব কিছু চিনে মিষ্টি কণ্ঠে জানিয়ে দেবো।</string>
+
+    <!-- Actions & Inputs -->
+    <string name="input_placeholder">লিখুন, ছবি দিন বা "হেলো মিম" বলুন…</string>
+    <string name="action_send">পাঠান</string>
+    <string name="action_speak_now">কথা বলুন</string>
+    <string name="action_stop_speaking">থামান</string>
+    <string name="action_save">সেভ করুন</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_add">যোগ করুন</string>
+    <string name="action_delete">মুছুন</string>
+    <string name="action_clear_chat">চ্যাট মুছুন</string>
+    <string name="action_retry">আবার চেষ্টা</string>
+    <string name="action_copy">কপি</string>
+    <string name="action_read_aloud">শুনুন</string>
+    <string name="action_test_voice">কণ্ঠ শুনুন</string>
+    <string name="action_pick_photo">ছবি নির্বাচন করুন</string>
+    <string name="action_pick_file">ফাইল / PDF দিন</string>
+    <string name="action_capture_describe">দেখে বলো</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_mic_button">ভয়েস ইনপুট শুরু করুন</string>
+    <string name="cd_send_button">বার্তা পাঠান</string>
+    <string name="cd_settings_button">সেটিংস ও কণ্ঠ খুলুন</string>
+    <string name="cd_notes_button">নোট তালিকা খুলুন</string>
+    <string name="cd_clear_chat_button">কথোপকথন পরিষ্কার করুন</string>
+    <string name="cd_speak_message">এই উত্তরটি পড়ে শোনান</string>
+    <string name="cd_stop_tts">ভয়েস পড়া বন্ধ করুন</string>
+    <string name="cd_copy_message">বার্তা কপি করুন</string>
+    <string name="cd_delete_note">নোট মুছুন</string>
+    <string name="cd_toggle_api_key">API Key দেখান বা লুকান</string>
+    <string name="cd_welcome_orb">মিম ভয়েস অ্যাসিস্ট্যান্ট অর্ব</string>
+    <string name="cd_close_sheet">প্যানেল বন্ধ করুন</string>
+    <string name="cd_wake_word_toggle">হেলো মিম হ্যান্ডস-ফ্রি চালু বা বন্ধ করুন</string>
+    <string name="cd_attach_button">ছবি বা ফাইল যুক্ত করুন</string>
+    <string name="cd_camera_button">ক্যামেরা খুলে দেখান</string>
+    <string name="cd_remove_attachment">সংযুক্তি সরান</string>
+    <string name="cd_switch_camera">ক্যামেরা পরিবর্তন করুন</string>
+    <string name="cd_capture_button">ছবি তুলে মিমকে দেখান</string>
+
+    <!-- Status Badges -->
+    <string name="status_ready">প্রস্তুত</string>
+    <string name="status_thinking">চিন্তা করছি…</string>
+    <string name="status_speaking">মিম বলছে…</string>
+    <string name="status_generating_voice">মিমের কণ্ঠ তৈরি হচ্ছে…</string>
+    <string name="status_wake_listening">"হেলো মিম" শুনছি…</string>
+    <string name="status_wake_off">হেলো মিম বন্ধ</string>
+    <string name="status_wake_active">হেলো মিম চালু</string>
+    <string name="status_wake_awaiting_command">বলুন, আমি শুনছি…</string>
+    <string name="status_gemini_builtin">Gemini AI</string>
+    <string name="status_custom_api">Custom API</string>
+    <string name="badge_time">সময়</string>
+    <string name="badge_date">তারিখ</string>
+    <string name="badge_note">নোট</string>
+    <string name="badge_calc">হিসাব</string>
+    <string name="badge_search">সার্চ</string>
+    <string name="badge_app">অ্যাপ</string>
+    <string name="badge_web">ওয়েব</string>
+    <string name="badge_ai">AI</string>
+
+    <!-- Quick Chips -->
+    <string name="chip_hello_mim">হেলো মিম</string>
+    <string name="chip_open_camera">ক্যামেরা খোলো</string>
+    <string name="chip_time">সময় কত?</string>
+    <string name="chip_date">আজকের তারিখ</string>
+    <string name="chip_calc">হিসাব (25+15)*2</string>
+    <string name="chip_note">নোট বাজার করতে হবে</string>
+    <string name="chip_list_notes">নোট দেখাও</string>
+    <string name="chip_open_youtube">ইউটিউব খোলো</string>
+    <string name="chip_search">সার্চ করো আবহাওয়া ঢাকা</string>
+    <string name="chip_ai_tip">ছোট একটি বাংলা গল্প বলো</string>
+
+    <!-- Camera Vision -->
+    <string name="camera_title">মিম ক্যামেরা ভিশন</string>
+    <string name="camera_hint">যেকোনো বস্তু, লেখা বা দৃশ্য ধরে বোতামে চাপুন</string>
+    <string name="camera_prompt_describe">সব বর্ণনা করো</string>
+    <string name="camera_prompt_identify">এটা কী?</string>
+    <string name="camera_prompt_read">লেখা পড়ো</string>
+    <string name="camera_prompt_solve">হিসাব করো</string>
+    <string name="camera_unavailable">এই ডিভাইসে ক্যামেরা চালু করা যায়নি।</string>
+    <string name="msg_camera_permission_needed">ক্যামেরা ভিশন ব্যবহার করতে ক্যামেরা পারমিশন প্রয়োজন।</string>
+
+    <!-- Sheets -->
+    <string name="settings_title">সেটিংস ও কণ্ঠ</string>
+    <string name="settings_ai_engine">AI ইঞ্জিন</string>
+    <string name="settings_provider_gemini">বিল্ট-ইন Gemini AI</string>
+    <string name="settings_provider_gemini_desc">কোনো API key ছাড়াই মিম বাংলা ও ইংরেজিতে উত্তর দেবে</string>
+    <string name="settings_provider_custom">Custom OpenAI API</string>
+    <string name="settings_provider_custom_desc">নিজস্ব API Key, Base URL ও Model ব্যবহার করুন</string>
+    <string name="settings_api_key">API Key</string>
+    <string name="settings_api_key_hint">sk-…</string>
+    <string name="settings_base_url">Base URL</string>
+    <string name="settings_model">Model</string>
+    <string name="settings_voice_section">মিমের কণ্ঠ ও ভাষা</string>
+    <string name="settings_voice_mode_gemini">আসল AI মেয়ের কণ্ঠ</string>
+    <string name="settings_voice_mode_device">ফোনের অফলাইন ভয়েস</string>
+    <string name="settings_gemini_voice_desc">Gemini স্টুডিও কণ্ঠ — একদম স্বাভাবিক বাংলা ও ইংরেজি উচ্চারণ</string>
+    <string name="settings_lang_bn">বাংলা (bn-BD)</string>
+    <string name="settings_lang_en">English (en-US)</string>
+    <string name="settings_auto_speak">উত্তর স্বয়ংক্রিয়ভাবে পড়ে শোনাও</string>
+    <string name="settings_wake_word">"হেলো মিম" হ্যান্ডস-ফ্রি মোড</string>
+    <string name="settings_wake_word_desc">অ্যাপ খোলা থাকলে "হেলো মিম" বললেই সাথে সাথে উত্তর দেবে</string>
+    <string name="settings_voice_preset_label">কণ্ঠের ধরন নির্বাচন করুন</string>
+    <string name="settings_device_voice_label">ফোনের ভয়েস (পরিবর্তনযোগ্য)</string>
+    <string name="settings_voice_auto">স্বয়ংক্রিয় (সেরা মেয়ের কণ্ঠ)</string>
+    <string name="settings_voice_show_all">সব ভয়েস দেখাও</string>
+    <string name="settings_voice_show_lang">শুধু ভাষার ভয়েস</string>
+    <string name="settings_voice_pitch">স্বরের তীক্ষ্ণতা (Pitch)</string>
+    <string name="settings_voice_speed">কথার গতি (Speed)</string>
+    <string name="settings_voice_preview_text">হ্যালো! আমি মিম, আপনার সহকারী। বলুন কীভাবে সাহায্য করতে পারি?</string>
+    <string name="settings_voice_unavailable">এই ডিভাইসে অতিরিক্ত TTS ভয়েস পাওয়া যায়নি, তবে পিচ ও গতি পরিবর্তন করে কণ্ঠ বদলাতে পারবেন।</string>
+    <string name="settings_saved">মিমের সেটিংস ও কণ্ঠ সংরক্ষিত হয়েছে।</string>
+
+    <string name="gemini_voice_aoede">Aoede • মিষ্টি মেয়ে</string>
+    <string name="gemini_voice_aoede_desc">স্বাভাবিক, কোমল ও আন্তরিক মেয়ের কণ্ঠ (ডিফল্ট)</string>
+    <string name="gemini_voice_leda">Leda • তরুণী মেয়ে</string>
+    <string name="gemini_voice_leda_desc">সজীব ও মিষ্টি তরুণী কণ্ঠ</string>
+    <string name="gemini_voice_zephyr">Zephyr • স্পষ্ট মেয়ে</string>
+    <string name="gemini_voice_zephyr_desc">উজ্জ্বল ও ঝরঝরে মেয়ের কণ্ঠ</string>
+    <string name="gemini_voice_kore">Kore • শান্ত নারী</string>
+    <string name="gemini_voice_kore_desc">আত্মবিশ্বাসী ও স্থির নারী কণ্ঠ</string>
+    <string name="gemini_voice_puck">Puck • প্রাণবন্ত পুরুষ</string>
+    <string name="gemini_voice_puck_desc">প্রাণবন্ত ও হাসিখুশি পুরুষ কণ্ঠ</string>
+    <string name="gemini_voice_charon">Charon • গভীর পুরুষ</string>
+    <string name="gemini_voice_charon_desc">গম্ভীর ও স্পষ্ট পুরুষ কণ্ঠ</string>
+
+    <string name="voice_preset_sweet_female">মিষ্টি মেয়ে</string>
+    <string name="voice_preset_natural_female">স্বাভাবিক নারী</string>
+    <string name="voice_preset_soft_calm">শান্ত ও মৃদু</string>
+    <string name="voice_preset_cheerful">প্রাণবন্ত</string>
+    <string name="voice_preset_deep">গভীর কণ্ঠ</string>
+    <string name="voice_preset_custom">কাস্টম</string>
+
+    <string name="notes_title">সংরক্ষিত নোট</string>
+    <string name="notes_empty_title">কোনো নোট নেই</string>
+    <string name="notes_empty_desc">\"নোট দুধ কিনতে হবে\" বলুন অথবা নিচে নতুন নোট যোগ করুন।</string>
+    <string name="notes_input_hint">নতুন নোট লিখুন…</string>
+    <string name="notes_cleared">সব নোট মুছে ফেলা হয়েছে।</string>
+
+    <!-- Messages & Errors -->
+    <string name="speech_prompt">হেলো মিম, বলুন…</string>
+    <string name="msg_mic_permission_needed">ভয়েস কমান্ড ও "হেলো মিম" চালু করতে মাইক্রোফোন পারমিশন প্রয়োজন।</string>
+    <string name="msg_speech_unavailable">ভয়েস রেকগনিশন পাওয়া যায়নি — অনুগ্রহ করে Google অ্যাপ ইনস্টল বা চালু করুন।</string>
+    <string name="msg_wake_enabled">"হেলো মিম" হ্যান্ডস-ফ্রি চালু হয়েছে। এখন ডাকলেই উত্তর দেবো!</string>
+    <string name="msg_wake_disabled">"হেলো মিম" হ্যান্ডস-ফ্রি বন্ধ করা হয়েছে।</string>
+    <string name="msg_copied">ক্লিপবোর্ডে কপি হয়েছে</string>
+    <string name="msg_chat_cleared">নতুন কথোপকথন শুরু হয়েছে।</string>
+    <string name="msg_greeting">জি, বলুন! আমি মিম, শুনছি। কীভাবে সাহায্য করতে পারি?</string>
+    <string name="msg_note_saved">নোটটি সংরক্ষিত হয়েছে।</string>
+    <string name="msg_no_notes">এখনো কোনো নোট সংরক্ষিত নেই।</string>
+    <string name="msg_missing_custom_key">Custom API Key দেওয়া হয়নি। সেটিংস থেকে API Key দিন অথবা বিল্ট-ইন Gemini AI চালু করুন।</string>
+    <string name="msg_ai_timeout">AI উত্তর দিতে বেশি সময় নিচ্ছে। অনুগ্রহ করে আবার চেষ্টা করুন।</string>
+    <string name="msg_ai_empty">AI থেকে খালি উত্তর এসেছে। আবার চেষ্টা করুন।</string>
+
+    <!-- Home Dashboard & Navigation -->
+    <string name="home_input_placeholder">মিমকে যা খুশি বলুন…</string>
+    <string name="home_battery_label">ব্যাটারি</string>
+    <string name="home_battery_charging">চার্জিং</string>
+    <string name="home_pill_music">গান</string>
+    <string name="home_pill_study">পড়াশোনা</string>
+    <string name="home_pill_diary">ডায়েরি</string>
+    <string name="home_card_weather">আবহাওয়া</string>
+    <string name="home_card_today">আজ</string>
+    <string name="home_card_mood">মুড</string>
+    <string name="home_weather_loading">লোড হচ্ছে…</string>
+    <string name="home_weather_retry">ট্যাপ করে দেখুন</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_scan">স্ক্যান</string>
+    <string name="nav_memories">স্মৃতি</string>
+    <string name="nav_chat">চ্যাট</string>
+    <string name="cd_battery_pill">ব্যাটারি ও টর্চ অবস্থা</string>
+    <string name="cd_back_home">হোমে ফিরে যান</string>
+
+    <!-- Extra Settings Fields & Voice Commands Hint -->
+    <string name="settings_profile_section">প্রোফাইল ও আবহাওয়া</string>
+    <string name="settings_user_name">আপনার নাম</string>
+    <string name="settings_weather_city">শহরের নাম (আবহাওয়া)</string>
+    <string name="settings_voice_commands_title">ভয়েস দিয়ে ফোন কন্ট্রোল</string>
+    <string name="settings_voice_commands_desc">বলুন: \"টর্চ জ্বালাও\", \"ভলিউম বাড়াও\", \"সাইলেন্ট করো\", \"অ্যালার্ম ৭টা\", \"টাইমার ৫ মিনিট\", \"ওয়াইফাই খোলো\", \"কল করো\", \"গান চালাও\", \"ব্যাটারি কত\", \"আবহাওয়া কেমন\", \"ইউটিউব খোলো\", \"ক্যামেরা খোলো\"</string>
+</resources>
